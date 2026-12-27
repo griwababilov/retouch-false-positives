@@ -1,0 +1,10 @@
+{
+    "detector": "univfd",
+    "score_type": "logit",
+    "threshold": -0.13886326551437378,
+    "decision_rule": ">",
+    "target_fpr": 0.05,
+    "calibration_fpr": 0.05,
+    "n_calibration": 200,
+    "false_positives": 10
+}
