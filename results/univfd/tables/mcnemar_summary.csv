@@ -1,0 +1,13 @@
+operation,factor,n_discordant,real_to_fake,fake_to_real,p_value,p_value_holm,significant
+contrast_curve,0.6,7,5,2,0.453125,1.0,False
+contrast_curve,0.8,4,2,2,1.0,1.0,False
+contrast_curve,1.2,7,2,5,0.453125,1.0,False
+contrast_curve,1.4,9,2,7,0.1796875,1.0,False
+saturation,0.6,13,7,6,1.0,1.0,False
+saturation,0.8,8,3,5,0.7265625,1.0,False
+saturation,1.2,5,4,1,0.375,1.0,False
+saturation,1.4,6,4,2,0.6875,1.0,False
+sharpness,0.25,3,0,3,0.25,1.0,False
+sharpness,0.5,6,2,4,0.6875,1.0,False
+sharpness,1.0,8,3,5,0.7265625,1.0,False
+sharpness,1.5,10,5,5,1.0,1.0,False
